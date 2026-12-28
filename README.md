@@ -1,6 +1,3 @@
-# devops-with-kubernetes
-University of Helsinki – DevOps with Kubernetes (5 ECTS)
-
 # DevOps with Kubernetes
 
 This repository contains my solutions and practical exercises for the DevOps with Kubernetes course offered by the University of Helsinki.
@@ -40,4 +37,4 @@ Applications are organized into individual directories, including their source c
 
 ## Author
 
-Maria Sansal
+Maria Santos
